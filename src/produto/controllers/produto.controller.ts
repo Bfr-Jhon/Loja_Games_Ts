@@ -1,14 +1,4 @@
-import {
-  Body,
-  Controller,
-  Delete,
-  Get,
-  Param,
-  ParseFloatPipe,
-  Post,
-  Put
-} from "@nestjs/common";
-
+import {Body,Controller,Delete,Get,Param,ParseFloatPipe,Post,Put} from "@nestjs/common";
 import { ProdutoService } from "../services/produto.service";
 import { Produto } from "../entities/produto.entity";
 
