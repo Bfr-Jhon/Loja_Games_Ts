@@ -4,6 +4,7 @@ import {
   Delete,
   Get,
   Param,
+  ParseFloatPipe,
   Post,
   Put
 } from "@nestjs/common";
@@ -40,5 +41,15 @@ export class ProdutoController {
   delete(@Param("id") id: number) {
     return this.produtoService.delete(id);
   }
+
+  @Get('/preco/maior/:valor')
+findByPrecoMaior(@Param('valor', ParseFloatPipe) valor: number) {
+  return this.produtoService.findByPrecoMaior(valor);
+}
+
+  @Get('/preco/menor/:valor')
+findByPrecoMenor(@Param('valor', ParseFloatPipe) valor: number) {
+  return this.produtoService.findByPrecoMenor(valor);
+}
 
 }
