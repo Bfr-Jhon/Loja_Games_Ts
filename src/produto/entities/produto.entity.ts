@@ -24,7 +24,7 @@ export class Produto {
 
     @Transform(({ value }: TransformFnParams) => value?.trim()) //Remover espaços em branco I/F
     @IsNotEmpty({ message: "O Link da foto é Obrigatório" }) //Força digitação
-    @Length(10, 255, { message: "O Link da foto deve ter entre 10 e 255 caracteres" })
+    @Length(10, 1000, { message: "O Link da foto deve ter entre 10 e 1000 caracteres" })
     @Column({ length: 255, nullable: false }) //VARCHAR(255) NOT NULL
     foto: string;
 
